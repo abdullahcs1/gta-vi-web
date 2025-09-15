@@ -1,12 +1,8 @@
 @import "tailwindcss";
 
-@font-face {
-    font-family: pricedown;
-    src: url(/gta-vi-web/public/pricedown.otf);
-}
 
 html,body{
     width:100%;
     height: 100%;
-    /* font-family:pricedown ; */
+    font-family:PriceDown ;
 }
